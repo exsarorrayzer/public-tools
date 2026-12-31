@@ -140,6 +140,7 @@ static int run_gui(void)
 int main(int argc, char **argv)
 {
     DWORD ids[2];
+    /* Alone on the console with no arguments: opened from Explorer. */
     if (argc == 1 && GetConsoleProcessList(ids, 2) == 1) {
         FreeConsole();
         return run_gui();
